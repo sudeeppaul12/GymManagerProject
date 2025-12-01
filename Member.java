@@ -74,10 +74,10 @@ public class Member
 	// ToString | How the infomation will be presented for the Member
 	public String toString()
 	{
-		return "Member Name: " + name + "\n" +
-				"Sex: " + sex + "\n" +
-				"Age: " + age + "\n" +
-				"Focus: " + focus + "\n";
+		return "NAME: " + name + " | " +
+				"SEX: " + sex + " | " +
+				"AGE: " + age + " | " +
+				"FOCUS: " + focus;
 	}
 	
 	// Equals | +equals(o:Member) : boolean

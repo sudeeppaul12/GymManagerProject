@@ -54,9 +54,7 @@ public class GymManager
 			}
 
 		}
-		
-		// If there is no name present then output a simple message
-		System.out.println("No Member Was Found With That Name!");
+
 	}
 	
 	// Implementation of Update Member
@@ -77,44 +75,26 @@ public class GymManager
 				return;
 			}
 		}
-		
-		// If there is no name present then output a simple message
-		System.out.println("No Member Was Found With That Name!");
+
 	}
 	
-	// Implementation of getAllMembers
-	public void getAllMembers()
-	{
-		for(Member m: members)
-		{
-			if(m != null)
-			{
-				System.out.println(m);
-			}
-		}
-	}
+
 	
-	//Implementation of findByName()
-	public void findByName(String name)
+	//Implementation of findMemberByName()
+	public Member findMemberByName(String name)
 	{
-		// Check to make sure the name is not null
-		if(name == null)
-		{
-			return;
-		}
-		
-		// Look through the list and find by name
-		for(Member m: members)
-		{
-			if(m != null && m.getName().equalsIgnoreCase(name))
-			{
-				System.out.println(m);
-				return;
-			}
-		}
-		// If there is no name present then output a simple message
-		System.out.println("No Member Was Found With That Name!");
+	    if (name == null) return null;
+
+	    for (Member m : members)
+	    {
+	        if (m != null && m.getName().equalsIgnoreCase(name))
+	        {
+	            return m;
+	        }
+	    }
+	    return null;
 	}
+
 	
 	// Method for the GUI later, getMembers()
 	public Member[] getMembers()
